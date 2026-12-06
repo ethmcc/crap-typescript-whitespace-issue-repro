@@ -1,0 +1,16 @@
+{
+  "name": "nested-callback-coverage-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --coverage",
+    "analyze": "crap-typescript src/repro-a.ts src/repro-b.ts",
+    "repro": "npm test && npm run analyze"
+  },
+  "devDependencies": {
+    "@barney-media/crap-typescript": "2.0.2",
+    "@barney-media/crap-typescript-core": "2.0.2",
+    "@vitest/coverage-istanbul": "5.0.0",
+    "vitest": "5.0.0"
+  }
+}
