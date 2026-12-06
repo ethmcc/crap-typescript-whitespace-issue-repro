@@ -1,7 +1,6 @@
 # Nested callback coverage reproduction
 
-This reproduces the issue described in the repository's `ISSUE.md`: coverage
-for the nested `apply` callback is reported as ambiguous and becomes N/A.
+Coverage for nested `apply` callback is reported as ambiguous and becomes N/A.
 
 Both fixtures execute the same callbacks. In `src/repro-a.ts`, the outer body’s numeric end column extends one space beyond the TypeScript body. In `src/repro-b.ts`, the property ends on its own line and Istanbul emits a null end column. `run` invokes the
 callback passed to it, and `transaction` creates `apply` as an arrow function
